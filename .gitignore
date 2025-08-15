@@ -1,0 +1,10 @@
+.env
+src/basic.py
+src/f1.py
+my_app/experiment.py
+downloaded_images
+fine_tuning_data
+fast_f1
+f1_background.jpg
+graph.png
+ask_f1.egg-info
